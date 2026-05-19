@@ -1,0 +1,69 @@
+ls
+pwd
+man ls
+ls -1
+ls -a
+man -la
+ls -la
+cd /
+ls
+ls -l
+cd etc
+ls -l
+cat passwd
+tac passwd
+pwd
+ls
+ls -a
+ls -l
+cd vim/
+ls
+-l
+cat vim/
+man
+man vim/
+man vim
+cd ..
+cd..
+cd ..
+ls -l
+vagrant halt
+ssh-keygen
+cat $HOME/.ssh/*.pub
+cd
+cd mkdir repogit
+cd
+mkdir repogit
+cd repogit
+git clone git@github.com:santinocazzuli/TP_AySO.git
+cd TP_AySO
+grep -i ubuntu /etc/passwd | awk -F:´{print $2}´ > datos_usuario.txt
+grep -i ubuntu /etc/passwd | awk -F: '{print $2}' > datos_usuario.txt
+echo "Usuario=$(whoami)" >> datos_usuario.txt
+git config --global user.email "santiniocazzuli@gmail.com"
+git config --global user.name "santinocazzuli"
+git add datos_usuario.txt
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+grep "model name" /proc/cpuinfo | head -n1 > info_pc.txt
+git add info_pc.txt
+git commit -m "feat: Añadiendo información de CPU"
+grep -v "nologin" /etc/passwd | head -n10 | sort -t: -k7 > lista_ordenada
+git add lista_ordenada
+git commit -m "ADD: Listado de usuarios ordenada"
+cat <<EOF >> README.md
+Alumno: Santino Cazzuli
+División: 115
+Turno: Turno mañana
+EOF
+
+git add README.md
+git commit -m "docs: actualizar README con datos del alumno"
+cat <<EOF > script_dir.sh
+mkdir -p ~/TP1/{arquitectura/Clase{1,2,3,4,5},so/Clase{1,2,3,4,5,6}}
+EOF
+
+chmod +x script_dir.sh
+./script_dir.sh
+git add script_dir.sh
+git commit -m "ADD: Añadiendo script"
+history -a
